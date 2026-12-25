@@ -1,0 +1,9 @@
+# local ignores - kieran-k27
+*.tar.gz
+.env
+dist/
+.env.local
+.direnv/
+.vscode/
+tmp/
+build/
